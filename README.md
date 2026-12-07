@@ -69,3 +69,14 @@ The cart lives in the signed Flask session as `{product_id: quantity}`. `/checko
 ---
 
 Built by [Manzi](https://github.com/Manzi-ol) - Phase 4: Full Stack & Impact.
+
+## Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Manzi-ol/ecommerce-store)
+
+The repo ships a `render.yaml` blueprint, a `Procfile`, and a `Dockerfile`, so it can run on any container host:
+
+```bash
+docker build -t ecommerce-store .
+docker run -p 8000:8000 -e PORT=8000 ecommerce-store
+```
